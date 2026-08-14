@@ -1,0 +1,156 @@
+<!DOCTYPE html> 
+<html lang="ta"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>facebook</title> 
+ 
+    <style> 
+        * { 
+            box-sizing: border-box; 
+        } 
+ 
+        body { 
+            margin: 0; 
+            background: #f0f2f5; 
+            font-family: Arial, sans-serif; 
+        } 
+ 
+        .container { 
+            text-align: center; 
+            padding-top: 85px; 
+        } 
+ 
+        .logo { 
+            font-size: 48px; 
+            font-weight: bold; 
+            color: #1877f2; 
+            margin-bottom: 8px; 
+        } 
+ 
+        .training { 
+            display: inline-block; 
+            background: #fff3cd; 
+            color: #664d03; 
+            padding: 5px 10px; 
+            border-radius: 4px; 
+            font-size: 12px; 
+            font-weight: bold; 
+            margin-bottom: 15px; 
+        } 
+ 
+        .login-box { 
+            width: 350px; 
+            background: white; 
+            margin: auto; 
+            padding: 20px 15px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.20); 
+        } 
+ 
+        .title { 
+            font-size: 16px; 
+            color: #444; 
+            margin-bottom: 18px; 
+        } 
+ 
+        input { 
+            width: 100%; 
+            height: 44px; 
+            padding: 12px; 
+            margin-bottom: 10px; 
+            border: 1px solid #ddd; 
+            border-radius: 6px; 
+            font-size: 14px; 
+        } 
+ 
+        input:focus { 
+            outline: none; 
+            border-color: #1877f2; 
+        } 
+ 
+        button { 
+            width: 100%; 
+            height: 44px; 
+            border: none; 
+            border-radius: 6px; 
+            background: #1877f2; 
+            color: white; 
+            font-size: 16px; 
+            font-weight: bold; 
+            cursor: pointer; 
+        } 
+ 
+        .forgot { 
+            margin-top: 16px; 
+            color: #1877f2; 
+            font-size: 13px; 
+        } 
+ 
+        .line { 
+            border-top: 1px solid #ddd; 
+            margin: 18px 0; 
+        } 
+ 
+        .message { 
+            color: green; 
+            font-size: 13px; 
+            font-weight: bold; 
+        } 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+<div class="container"> 
+ 
+    <div class="logo"> 
+        FaceBook Demo 
+    </div> 
+ 
+    <div class="training"> 
+        
+    </div> 
+ 
+    <div class="login-box"> 
+ 
+        <div class="title"> 
+            FaceBook இல் உள்நுழைக 
+        </div> 
+ 
+        <form onsubmit="login(event)"> 
+ 
+            <input 
+                type="text" 
+                placeholder="மின்னஞ்சல் அல்லது மொபைல்" 
+                required 
+            > 
+ 
+            <input 
+                type="password" 
+                placeholder="கடவுச்சொல்" 
+                required 
+            > 
+ 
+            <button type="submit"> 
+                உள்நுழைக 
+            </button> 
+ 
+        </form> 
+ 
+        <div class="forgot"> 
+            கணக்கு மறந்துவிட்டதா?. Facebook-இல் பதிவு பெறவும்
+        </div> 
+ 
+        <div class="line"></div> 
+ 
+        <div id="message" class="message"></div> 
+ 
+    </div> 
+ 
+</div> 
+ 
+
+ 
+</body> 
+</html>
